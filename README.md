@@ -40,3 +40,13 @@ A React-based personal finance management application that helps users track exp
 ## GitHub Repository
 
 https://github.com/pidishettysandhya1/ai-smart-finance-assistant
+
+## Screenshots
+
+### Dashboard Overview
+
+![Dashboard Overview](./Screenshots/dashboard-overview.png)
+
+### Search Functionality
+
+![Search Functionality](./Screenshots/search-feature.png)
