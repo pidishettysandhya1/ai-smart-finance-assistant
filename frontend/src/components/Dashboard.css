@@ -1,0 +1,41 @@
+.dashboard {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.card {
+  width: 180px;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.total {
+  background: #0f766e;
+}
+
+.food {
+  background: #f59e0b;
+}
+
+.shopping {
+  background: #8b5cf6;
+}
+
+.travel {
+  background: #3b82f6;
+}
+
+.bills {
+  background: #ef4444;
+}
